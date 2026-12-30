@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Immediate%20Joiner-brightgreen?style=flat-square" />
   <img src="https://img.shields.io/badge/Open%20to-Relocation-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/B.Tech-ECE%202026-teal?style=flat-square" />
 </p>
@@ -12,9 +12,10 @@
 
 ## 👨‍💻 About Me
 
-- 💼 Software Trainee Associate at RayMedis.
-- ☕ Java Backend Developer focused on Spring Boot and REST APIs.
+- 💼 Former Software Trainee Associate at RayMedis (Oct 2026 – Dec 2026).
+- ☕ Java Backend Developer focused on Spring Boot, REST APIs, and distributed systems.
 - 🏗️ Building backend applications using Modular Monolith and Microservices architecture.
+- 🤖 Exploring AI integration in Java using LangChain4j (Ollama & OpenAI).
 - 🧠 Solved 500+ DSA problems across LeetCode, GFG, and CodeChef.
 - 🗄️ Interested in database design, transactional systems, and scalable backend development.
 
@@ -25,8 +26,9 @@
 | Category | Skills |
 |---|---|
 | **Languages** | Java, SQL |
-| **Backend** | Spring Boot, Spring Data JPA, Hibernate, REST APIs |
-| **Architecture** | Modular Monolith, Microservices, System Design |
+| **Backend** | Spring Boot, Spring Data JPA, Hibernate, REST APIs, OpenFeign |
+| **AI & LLM** | LangChain4j, Ollama (`llama3.2:1b`), OpenAI |
+| **Architecture** | Modular Monolith, Microservices, Saga Pattern, System Design |
 | **Database** | PostgreSQL, MySQL, Redis |
 | **Security & Testing** | Spring Security, RBAC, Postman, API Testing |
 | **Messaging** | Apache Kafka |
@@ -38,17 +40,32 @@
 ## 💼 Experience
 
 ### Software Trainee Associate — RayMedis
-📍 Visakhapatnam | October 2026 – Present
+📍 Visakhapatnam | October 2026 – December 2026
 
-- Developing an E-Commerce Store Management Application using Spring Boot and Modular Monolith architecture.
-- Building backend modules for Store Management, Product Catalog, SKU Management, and Order Processing.
-- Implementing REST APIs using Spring Data JPA, Hibernate, and PostgreSQL.
-- Designing relational database schemas and implementing transactional business logic.
-- Working on request validation, centralized exception handling, and API testing using Postman.
+- Developed backend modules for an E-Commerce Store Management Application using Spring Boot and Modular Monolith architecture.
+- Delivered **40+ REST endpoints** across Store Management, Product Catalog, SKU Management, Order Processing, and partial shipment workflows.
+- Implemented REST APIs using Spring Data JPA, Hibernate, and PostgreSQL.
+- Designed relational database schemas and implemented transactional business logic.
+- Worked on request validation, centralized exception handling, and API testing using Postman.
 
 ---
 
 ## 🚀 Projects
+
+### 🏦 Digital Banking System with Real-Time Fraud Detection
+**Java · Spring Boot · Apache Kafka · Redis · PostgreSQL · OpenFeign · Spring Security**
+
+- Connected `TransactionService` and `AccountService` using OpenFeign (`AccountServiceClient`) for inter-service communication.
+- Implemented distributed transaction handling (Saga pattern) with automated compensating refunds on failed or flagged transfers.
+- Built Redis-backed OTP verification (`verification:otp:<key>`) with TTL expiration and null-safe lookup before approving transfers.
+- Used Apache Kafka (`KafkaTemplate`) to publish transaction events asynchronously, consume fraud analysis results, block flagged accounts, and finalize valid transfers (`processCleanResult`).
+
+### 🤖 AI-Powered Conversational Assistant (ChatHelper)
+**Java · Spring Boot · LangChain4j · Ollama (`llama3.2:1b`) · OpenAI**
+
+- Built a modular `ChatHelper` orchestration layer supporting both local (**Ollama**) and cloud (**OpenAI**) language models.
+- Implemented isolated per-user conversational history using `MessageWindowChatMemory` to retain context across turns.
+- Integrated `StreamingChatModel` to return AI responses progressively in real time.
 
 ### 🏥 Healthcare Appointment Management System
 **Java · Spring Boot · PostgreSQL · Apache Kafka · Spring Security**
@@ -71,7 +88,7 @@
 
 ## 📊 At a Glance
 
-| 500+ | 15+ | 3 |
+| 500+ | 40+ | 3 |
 |:---:|:---:|:---:|
 | DSA Problems Solved | REST APIs Built | Coding Platforms |
 
